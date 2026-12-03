@@ -1,6 +1,6 @@
 {
-  "ultima_execucao_utc": "2026-12-01T00:07:24.667029+00:00",
-  "ultima_execucao_local": "30/11/2026 21:07",
+  "ultima_execucao_utc": "2026-12-03T13:19:56.077477+00:00",
+  "ultima_execucao_local": "03/12/2026 10:19",
   "sites": {
     "Mercado Livre": {
       "anuncios": 0,
@@ -11,10 +11,8 @@
       ]
     },
     "Amazon": {
-      "anuncios": 37,
-      "erros": [
-        "Nespresso Essenza Mini: 0 resultados (título da página: 'Amazon.com.br Algo deu errado') — possível bloqueio ou seletor desatualizado"
-      ]
+      "anuncios": 41,
+      "erros": []
     },
     "Casas Bahia": {
       "anuncios": 0,
