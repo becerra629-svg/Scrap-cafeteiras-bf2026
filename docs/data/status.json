@@ -1,17 +1,13 @@
 {
-  "ultima_execucao_utc": "2026-12-10T01:30:54.575999+00:00",
-  "ultima_execucao_local": "09/12/2026 22:30",
+  "ultima_execucao_utc": "2026-12-12T04:07:31.688915+00:00",
+  "ultima_execucao_local": "12/12/2026 01:07",
   "sites": {
     "Mercado Livre": {
-      "anuncios": 0,
-      "erros": [
-        "Nespresso Essenza Mini: 0 resultados (título da página: 'Mercado Libre') — possível bloqueio ou seletor desatualizado",
-        "Nespresso Vertuo Pop: 0 resultados (título da página: 'Mercado Libre') — possível bloqueio ou seletor desatualizado",
-        "Dolce Gusto Mini Me: 0 resultados (título da página: 'Mercado Libre') — possível bloqueio ou seletor desatualizado"
-      ]
+      "anuncios": 236,
+      "erros": []
     },
     "Amazon": {
-      "anuncios": 43,
+      "anuncios": 39,
       "erros": []
     },
     "Casas Bahia": {
