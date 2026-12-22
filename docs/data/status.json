@@ -1,6 +1,6 @@
 {
-  "ultima_execucao_utc": "2026-12-20T16:08:20.270268+00:00",
-  "ultima_execucao_local": "20/12/2026 13:08",
+  "ultima_execucao_utc": "2026-12-22T18:05:19.837510+00:00",
+  "ultima_execucao_local": "22/12/2026 15:05",
   "sites": {
     "Mercado Livre": {
       "anuncios": 0,
@@ -11,15 +11,15 @@
       ]
     },
     "Amazon": {
-      "anuncios": 38,
+      "anuncios": 40,
       "erros": []
     },
     "Casas Bahia": {
       "anuncios": 0,
       "erros": [
-        "Nespresso Essenza Mini: 0 resultados (título da página: '') — possível bloqueio ou seletor desatualizado",
-        "Nespresso Vertuo Pop: 0 resultados (título da página: '') — possível bloqueio ou seletor desatualizado",
-        "Dolce Gusto Mini Me: 0 resultados (título da página: '') — possível bloqueio ou seletor desatualizado"
+        "Nespresso Essenza Mini: 0 resultados (título da página: 'Access Denied') — possível bloqueio ou seletor desatualizado",
+        "Nespresso Vertuo Pop: 0 resultados (título da página: 'Access Denied') — possível bloqueio ou seletor desatualizado",
+        "Dolce Gusto Mini Me: 0 resultados (título da página: 'Access Denied') — possível bloqueio ou seletor desatualizado"
       ]
     },
     "Magazine Luiza": {
