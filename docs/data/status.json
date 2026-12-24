@@ -1,6 +1,6 @@
 {
-  "ultima_execucao_utc": "2026-12-22T18:05:19.837510+00:00",
-  "ultima_execucao_local": "22/12/2026 15:05",
+  "ultima_execucao_utc": "2026-12-24T17:45:22.444036+00:00",
+  "ultima_execucao_local": "24/12/2026 14:45",
   "sites": {
     "Mercado Livre": {
       "anuncios": 0,
@@ -11,7 +11,7 @@
       ]
     },
     "Amazon": {
-      "anuncios": 40,
+      "anuncios": 44,
       "erros": []
     },
     "Casas Bahia": {
